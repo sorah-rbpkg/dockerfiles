@@ -22,8 +22,8 @@
     "trixie": "4.0.10-0nkmi1~trixie"
   },
   "4.1": {
-    "noble": "4.1.0-0nkmi1~noble",
-    "resolute": "4.1.0-0nkmi1~resolute",
-    "trixie": "4.1.0-0nkmi1~trixie"
+    "noble": "4.1.0-0nkmi2~noble",
+    "resolute": "4.1.0-0nkmi2~resolute",
+    "trixie": "4.1.0-0nkmi2~trixie"
   }
 }
