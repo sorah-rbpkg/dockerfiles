@@ -8737,8 +8737,8 @@
       "manifest-hub-latest": {
          "name": "manifest-hub-latest",
          "needs": [
-            "build-4x0-noble-amd64",
-            "build-4x0-noble-arm64"
+            "build-4x1-resolute-amd64",
+            "build-4x1-resolute-arm64"
          ],
          "permissions": {
             "contents": "read",
@@ -8783,15 +8783,15 @@
             {
                "uses": "actions/download-artifact@v4",
                "with": {
-                  "name": "build-4x0-noble-amd64-artifacts",
-                  "path": "tmp/build-4x0-noble-amd64-artifacts"
+                  "name": "build-4x1-resolute-amd64-artifacts",
+                  "path": "tmp/build-4x1-resolute-amd64-artifacts"
                }
             },
             {
                "uses": "actions/download-artifact@v4",
                "with": {
-                  "name": "build-4x0-noble-arm64-artifacts",
-                  "path": "tmp/build-4x0-noble-arm64-artifacts"
+                  "name": "build-4x1-resolute-arm64-artifacts",
+                  "path": "tmp/build-4x1-resolute-arm64-artifacts"
                }
             },
             {
@@ -11309,8 +11309,8 @@
       "manifest-main-latest": {
          "name": "manifest-main-latest",
          "needs": [
-            "build-4x0-noble-amd64",
-            "build-4x0-noble-arm64"
+            "build-4x1-resolute-amd64",
+            "build-4x1-resolute-arm64"
          ],
          "permissions": {
             "attestations": "write",
@@ -11356,15 +11356,15 @@
             {
                "uses": "actions/download-artifact@v4",
                "with": {
-                  "name": "build-4x0-noble-amd64-artifacts",
-                  "path": "tmp/build-4x0-noble-amd64-artifacts"
+                  "name": "build-4x1-resolute-amd64-artifacts",
+                  "path": "tmp/build-4x1-resolute-amd64-artifacts"
                }
             },
             {
                "uses": "actions/download-artifact@v4",
                "with": {
-                  "name": "build-4x0-noble-arm64-artifacts",
-                  "path": "tmp/build-4x0-noble-arm64-artifacts"
+                  "name": "build-4x1-resolute-arm64-artifacts",
+                  "path": "tmp/build-4x1-resolute-arm64-artifacts"
                }
             },
             {

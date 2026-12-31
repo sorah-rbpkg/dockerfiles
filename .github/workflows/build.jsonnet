@@ -217,8 +217,8 @@ local build_jobs = [
 ];
 
 // manifest.rb --latest reads only the default distro of the newest series that is not proposed. NOTE: keep in sync with config.rb
-local latest_series = '4.0';
-local latest_default_distro = 'noble';
+local latest_series = '4.1';
+local latest_default_distro = 'resolute';
 local latest_manifest_parents = [pattern_to_job_name('build', pattern) for pattern in build_job_patterns if pattern.series == latest_series && pattern.distro == latest_default_distro];
 local manifest_jobs = std.flattenArrays([
   manifest_subtag_job(pattern)

@@ -37,13 +37,13 @@ for instance: `public.ecr.aws/sorah/ruby:3.2-dev-noble`, `public.ecr.aws/sorah/r
 - `3.3`, `3.3-dev` distro= `focal`, __`jammy`__, `noble`, `bullseye`, `bookworm`, `trixie`
 - `3.4`, `3.4-dev` distro= `jammy`, __`noble`__, `resolute`, `bookworm`, `trixie`
 - `4.0`, `4.0-dev` distro= `jammy`, __`noble`__, `resolute`, `bookworm`, `trixie`
-- `4.1`, `4.1-dev` distro= `noble`, __`resolute`__, `trixie` (preview, from the `-proposed` suites; never `latest`)
+- `4.1`, `4.1-dev` distro= `noble`, __`resolute`__, `trixie`
 
 _a distro marked bold is default - used on tags which omits DISTRO_
 
 ### Nightly
 
-`{SERIES}.next`, `{SERIES}.next-{DISTRO}`, `{SERIES}.next-dev` and `{SERIES}.next-dev-{DISTRO}` install a weekly package of the tip of Ruby's `ruby_N_M` branch, for `3.3`, `3.4` and `4.0` on the distros of their list above. They are for trying fixes before their release, and are rebuilt with each new snapshot without any review.
+`{SERIES}.next`, `{SERIES}.next-{DISTRO}`, `{SERIES}.next-dev` and `{SERIES}.next-dev-{DISTRO}` install a weekly package of the tip of Ruby's `ruby_N_M` branch, for `3.3`, `3.4`, `4.0` and `4.1` on the distros of their list above. They are for trying fixes before their release, and are rebuilt with each new snapshot without any review.
 
 The package is `rubyN.M` of version `<X.Y.Z>+git<YYYYMMDD>.g<commit>-0nkmi0~<distro>`, built by [sorah-rbpkg/build](https://github.com/sorah-rbpkg/build)'s `nightly.yml` and not in the apt repository. Its `ruby-defaults` and `rubygems-integration` are the released ones.
 

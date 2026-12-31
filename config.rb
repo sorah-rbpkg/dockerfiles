@@ -164,7 +164,7 @@ SERIES = [
   Release.new(version: '3.3', default_distro: 'jammy', arm: true),
   Release.new(version: '3.4', default_distro: 'noble', arm: true),
   Release.new(version: '4.0', default_distro: 'noble', arm: true),
-  Release.new(version: '4.1', default_distro: 'resolute', arm: true, proposed: true),
+  Release.new(version: '4.1', default_distro: 'resolute', arm: true),
 ]
 
 def find_series(version)
