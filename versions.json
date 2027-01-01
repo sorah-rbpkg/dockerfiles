@@ -15,11 +15,11 @@
     "trixie": "3.4.13-0nkmi2~trixie"
   },
   "4.0": {
-    "bookworm": "4.0.10-0nkmi1~bookworm",
-    "jammy": "4.0.10-0nkmi1~jammy",
-    "noble": "4.0.10-0nkmi1~noble",
-    "resolute": "4.0.10-0nkmi1~resolute",
-    "trixie": "4.0.10-0nkmi1~trixie"
+    "bookworm": "4.0.10-0nkmi2~bookworm",
+    "jammy": "4.0.10-0nkmi2~jammy",
+    "noble": "4.0.10-0nkmi2~noble",
+    "resolute": "4.0.10-0nkmi2~resolute",
+    "trixie": "4.0.10-0nkmi2~trixie"
   },
   "4.1": {
     "noble": "4.1.0-0nkmi2~noble",
