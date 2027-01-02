@@ -118,7 +118,7 @@
         "arm64": "nightly-ruby4.0-jammy-arm64"
       },
       "revision": "1450ab132d269d25e0eae10664a8ae73094df61c",
-      "run_id": 53099835704,
+      "run_id": 53253277602,
       "version": "4.0.10+git20261231.g1450ab132d-0nkmi0~jammy"
     },
     "noble": {
@@ -127,7 +127,7 @@
         "arm64": "nightly-ruby4.0-noble-arm64"
       },
       "revision": "1450ab132d269d25e0eae10664a8ae73094df61c",
-      "run_id": 53099835704,
+      "run_id": 53253277602,
       "version": "4.0.10+git20261231.g1450ab132d-0nkmi0~noble"
     },
     "resolute": {
@@ -135,9 +135,9 @@
         "amd64": "nightly-ruby4.0-resolute-amd64",
         "arm64": "nightly-ruby4.0-resolute-arm64"
       },
-      "revision": "342caec27b8413b5a9b786db9951623b167856ba",
-      "run_id": 41788937389,
-      "version": "4.0.9+git20261103.g342caec27b-0nkmi0~resolute"
+      "revision": "1450ab132d269d25e0eae10664a8ae73094df61c",
+      "run_id": 53253277602,
+      "version": "4.0.10+git20261231.g1450ab132d-0nkmi0~resolute"
     },
     "trixie": {
       "artifacts": {
@@ -145,7 +145,7 @@
         "arm64": "nightly-ruby4.0-trixie-arm64"
       },
       "revision": "1450ab132d269d25e0eae10664a8ae73094df61c",
-      "run_id": 53099835704,
+      "run_id": 53253277602,
       "version": "4.0.10+git20261231.g1450ab132d-0nkmi0~trixie"
     }
   },
